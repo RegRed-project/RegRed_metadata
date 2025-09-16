@@ -1,5 +1,7 @@
 # RegRed metadata
 
+[![DOI](https://zenodo.org/badge/1058003106.svg)](https://doi.org/10.5281/zenodo.17135625)
+
 ## Towards a new global database of regional red lists (RegRed): metadata
 
 *Ivo Kadlec, Adam Uličný, Petr Keil <a dir="ltr" href="http://orcid.org/0000-0003-3017-1858" target="_blank"><img class="is-rounded" src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" width="15"></a> & Florencia Grattarola <a dir="ltr" href="http://orcid.org/0000-0001-8282-5732" target="_blank"><img class="is-rounded" src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" width="15"></a>*
